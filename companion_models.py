@@ -266,7 +266,7 @@ def combine_calendars():
     """Best available calendar for each district-year.
 
     complete published calendar > documented first/last days and breaks + standard holidays by rule
-    > extrapolation from the district's 2026-27 calendar.
+    > extrapolation from the district's 2026-27 calendar, with any partially documented dates substituted.
     """
     ext = extrapolate_calendars().assign(basis="extrapolated from 2026-27 calendar")
     if not CAL_DOCUMENTED.exists():
@@ -281,6 +281,15 @@ def combine_calendars():
             parts.append(e)
         elif (g.status == "complete").all():
             parts.append(g.assign(rule="", basis="published calendar"))
+        elif (g.status == "partial").all():
+            # Extrapolated calendar with the documented dates substituted: a documented first or last day
+            # replaces the extrapolated one, and a documented closure replaces any extrapolated closure it overlaps.
+            basis = "extrapolated from 2026-27 calendar, documented dates substituted"
+            keep = ~e.kind.isin(set(g.kind) - {"closed"})
+            for r in g[g.kind == "closed"].itertuples():
+                keep &= ~((e.kind == "closed") & (e.start <= r.end) & (e.end >= r.start))
+            parts.append(e[keep].assign(basis=basis))
+            parts.append(g.assign(rule="", basis=basis))
         else:
             basis = "documented dates and breaks + standard holidays"
             hol = e[(e.kind == "closed") & e.rule.isin(STANDARD_HOLIDAYS)]

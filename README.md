@@ -8,6 +8,8 @@ binomial (NB2) regression, using log tests as an offset and site and calendar-mo
 panel Newey-West. The predictors are temperature, relative humidity, precipitation, maximum wind, log domestic air
 arrivals, and the share of weekdays that schools were in session.
 
+*The views expressed are those of the authors and do not reflect the official policy or position of the Department of the Army, the Department of Defense, or the U.S. Government.*
+
 | File | Contents |
 |---|---|
 | `companion_models.py` | Primary analysis: weather download, school calendars, models and sensitivity analyses, figures |
@@ -101,10 +103,12 @@ build it for a different site or district:
 3. **Add historical calendars in `calendar_documented.csv`** when you can find them. Use `status=complete` when
    every no-school weekday of that year is listed. Use `status=documented` when only the first and last days and
    the major breaks are known; single-day holidays are then added by rule from the template. Record the source of
-   each row.
+   each row. Use `status=partial` when only a few dates are known (for example, the first day): the year is
+   extrapolated from the template and the listed dates replace the extrapolated ones.
 
 4. **Check precedence.** For each district-year the script uses a complete calendar if there is one, then
-   documented dates plus rule-based holidays, then extrapolation from the template.
+   documented dates plus rule-based holidays, then extrapolation from the template (with any partial dates
+   substituted).
 
 5. **Run `python companion_models.py calendar`** and review `outputs/calendar_dates_used.csv`. Check the
    extrapolated years in particular, because district calendars change from year to year.
