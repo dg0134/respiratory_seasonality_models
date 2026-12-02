@@ -1,0 +1,128 @@
+# Historical school calendars. status=complete: every no-school weekday listed (published calendar).
+# status=documented: first/last student days and major breaks from district calendars; standard holidays are added
+# by rule from calendar_templates.csv. District-years not listed here are extrapolated from the 2026-27 calendar.
+district,school_year,kind,start,end,label,source,status
+Hawaii DOE,2021-22,first_day,2021-08-03,2021-08-03,First student day,HIDOE Official School Calendar (Google Calendar feed),documented
+Hawaii DOE,2021-22,last_day,2022-05-26,2022-05-26,Last student day,HIDOE Official School Calendar (Google Calendar feed),documented
+Hawaii DOE,2021-22,closed,2021-10-11,2021-10-15,Break,HIDOE Official School Calendar (Google Calendar feed),documented
+Hawaii DOE,2021-22,closed,2021-11-25,2021-11-26,Break,HIDOE Official School Calendar (Google Calendar feed),documented
+Hawaii DOE,2021-22,closed,2021-12-20,2022-01-03,Break,HIDOE Official School Calendar (Google Calendar feed),documented
+Hawaii DOE,2021-22,closed,2022-03-14,2022-03-18,Break,HIDOE Official School Calendar (Google Calendar feed),documented
+Hawaii DOE,2023-24,first_day,2023-08-07,2023-08-07,First student day,HIDOE Official School Calendar (Google Calendar feed),documented
+Hawaii DOE,2023-24,last_day,2024-05-30,2024-05-30,Last student day,HIDOE Official School Calendar (Google Calendar feed),documented
+Hawaii DOE,2023-24,closed,2023-10-09,2023-10-13,Break,HIDOE Official School Calendar (Google Calendar feed),documented
+Hawaii DOE,2023-24,closed,2023-11-23,2023-11-24,Break,HIDOE Official School Calendar (Google Calendar feed),documented
+Hawaii DOE,2023-24,closed,2023-12-22,2024-01-05,Break,HIDOE Official School Calendar (Google Calendar feed),documented
+Hawaii DOE,2023-24,closed,2024-03-18,2024-03-22,Break,HIDOE Official School Calendar (Google Calendar feed),documented
+Hawaii DOE,2024-25,first_day,2024-08-05,2024-08-05,First student day,HIDOE Official School Calendar (Google Calendar feed),documented
+Hawaii DOE,2024-25,last_day,2025-05-30,2025-05-30,Last student day,HIDOE Official School Calendar (Google Calendar feed),documented
+Hawaii DOE,2024-25,closed,2024-10-07,2024-10-11,Break,HIDOE Official School Calendar (Google Calendar feed),documented
+Hawaii DOE,2024-25,closed,2024-11-28,2024-11-29,Break,HIDOE Official School Calendar (Google Calendar feed),documented
+Hawaii DOE,2024-25,closed,2024-12-23,2025-01-06,Break,HIDOE Official School Calendar (Google Calendar feed),documented
+Hawaii DOE,2024-25,closed,2025-03-17,2025-03-21,Break,HIDOE Official School Calendar (Google Calendar feed),documented
+Hawaii DOE,2025-26,first_day,2025-08-04,2025-08-04,First student day,HIDOE Official School Calendar (Google Calendar feed),documented
+Hawaii DOE,2025-26,last_day,2026-05-28,2026-05-28,Last student day,HIDOE Official School Calendar (Google Calendar feed),documented
+Hawaii DOE,2025-26,closed,2025-10-06,2025-10-10,Break,HIDOE Official School Calendar (Google Calendar feed),documented
+Hawaii DOE,2025-26,closed,2025-11-27,2025-11-28,Break,HIDOE Official School Calendar (Google Calendar feed),documented
+Hawaii DOE,2025-26,closed,2025-12-22,2026-01-05,Break,HIDOE Official School Calendar (Google Calendar feed),documented
+Hawaii DOE,2025-26,closed,2026-03-16,2026-03-20,Break,HIDOE Official School Calendar (Google Calendar feed),documented
+Clover Park SD,2021-22,first_day,2021-09-07,2021-09-07,First student day,"secondary source (Patch, quoting district)",documented
+Clover Park SD,2021-22,last_day,2022-06-17,2022-06-17,Last student day,"secondary source (Patch, quoting district)",documented
+Clover Park SD,2021-22,closed,2021-11-24,2021-11-26,Break,"secondary source (Patch, quoting district)",documented
+Clover Park SD,2021-22,closed,2021-12-20,2022-01-03,Break,"secondary source (Patch, quoting district)",documented
+Clover Park SD,2021-22,closed,2022-04-04,2022-04-08,Break,"secondary source (Patch, quoting district)",documented
+Clover Park SD,2022-23,first_day,2022-08-31,2022-08-31,First student day,Clover Park SD district calendar,documented
+Clover Park SD,2022-23,last_day,2023-06-15,2023-06-15,Last student day,Clover Park SD district calendar,documented
+Clover Park SD,2022-23,closed,2022-11-24,2022-11-25,Break,Clover Park SD district calendar,documented
+Clover Park SD,2022-23,closed,2022-12-19,2022-12-30,Break,Clover Park SD district calendar,documented
+Clover Park SD,2022-23,closed,2023-04-03,2023-04-07,Break,Clover Park SD district calendar,documented
+Clover Park SD,2023-24,first_day,2023-08-30,2023-08-30,First student day,Clover Park SD district calendar,documented
+Clover Park SD,2023-24,last_day,2024-06-12,2024-06-12,Last student day,Clover Park SD district calendar,documented
+Clover Park SD,2023-24,closed,2023-11-23,2023-11-24,Break,Clover Park SD district calendar,documented
+Clover Park SD,2023-24,closed,2023-12-25,2024-01-05,Break,Clover Park SD district calendar,documented
+Clover Park SD,2023-24,closed,2024-04-01,2024-04-05,Break,Clover Park SD district calendar,documented
+Clover Park SD,2024-25,first_day,2024-08-28,2024-08-28,First student day,Clover Park SD district calendar,documented
+Clover Park SD,2024-25,last_day,2025-06-11,2025-06-11,Last student day,Clover Park SD district calendar,documented
+Clover Park SD,2024-25,closed,2024-11-28,2024-11-29,Break,Clover Park SD district calendar,documented
+Clover Park SD,2024-25,closed,2024-12-23,2025-01-03,Break,Clover Park SD district calendar,documented
+Clover Park SD,2024-25,closed,2025-03-31,2025-04-04,Break,Clover Park SD district calendar,documented
+Clover Park SD,2025-26,first_day,2025-08-27,2025-08-27,First student day,Clover Park SD district calendar,documented
+Clover Park SD,2025-26,last_day,2026-06-10,2026-06-10,Last student day,Clover Park SD district calendar,documented
+Clover Park SD,2025-26,closed,2025-11-27,2025-11-28,Break,Clover Park SD district calendar,documented
+Clover Park SD,2025-26,closed,2025-12-22,2026-01-02,Break,Clover Park SD district calendar,documented
+Clover Park SD,2025-26,closed,2026-03-30,2026-04-03,Break,Clover Park SD district calendar,documented
+Fort Sam Houston ISD,2021-22,first_day,2021-08-18,2021-08-18,First student day,FSHISD Annual Adopted Calendar feed,documented
+Fort Sam Houston ISD,2021-22,last_day,2022-05-27,2022-05-27,Last student day,FSHISD Annual Adopted Calendar feed,documented
+Fort Sam Houston ISD,2021-22,closed,2021-11-22,2021-11-26,Break,FSHISD Annual Adopted Calendar feed,documented
+Fort Sam Houston ISD,2021-22,closed,2021-12-20,2022-01-03,Break,FSHISD Annual Adopted Calendar feed,documented
+Fort Sam Houston ISD,2021-22,closed,2022-03-14,2022-03-18,Break,FSHISD Annual Adopted Calendar feed,documented
+Fort Sam Houston ISD,2022-23,first_day,2022-08-15,2022-08-15,First student day,FSHISD Annual Adopted Calendar feed,documented
+Fort Sam Houston ISD,2022-23,last_day,2023-05-25,2023-05-25,Last student day,FSHISD Annual Adopted Calendar feed,documented
+Fort Sam Houston ISD,2022-23,closed,2022-11-21,2022-11-25,Break,FSHISD Annual Adopted Calendar feed,documented
+Fort Sam Houston ISD,2022-23,closed,2022-12-19,2023-01-04,Break,FSHISD Annual Adopted Calendar feed,documented
+Fort Sam Houston ISD,2022-23,closed,2023-03-13,2023-03-17,Break,FSHISD Annual Adopted Calendar feed,documented
+Fort Sam Houston ISD,2023-24,first_day,2023-08-14,2023-08-14,First student day,FSHISD Annual Adopted Calendar feed,documented
+Fort Sam Houston ISD,2023-24,last_day,2024-05-23,2024-05-23,Last student day,FSHISD Annual Adopted Calendar feed,documented
+Fort Sam Houston ISD,2023-24,closed,2023-11-20,2023-11-24,Break,FSHISD Annual Adopted Calendar feed,documented
+Fort Sam Houston ISD,2023-24,closed,2023-12-22,2024-01-08,Break,FSHISD Annual Adopted Calendar feed,documented
+Fort Sam Houston ISD,2023-24,closed,2024-03-11,2024-03-15,Break,FSHISD Annual Adopted Calendar feed,documented
+Fort Sam Houston ISD,2024-25,first_day,2024-08-14,2024-08-14,First student day,FSHISD Annual Adopted Calendar feed,documented
+Fort Sam Houston ISD,2024-25,last_day,2025-05-22,2025-05-22,Last student day,FSHISD Annual Adopted Calendar feed,documented
+Fort Sam Houston ISD,2024-25,closed,2024-11-25,2024-11-29,Break,FSHISD Annual Adopted Calendar feed,documented
+Fort Sam Houston ISD,2024-25,closed,2024-12-23,2025-01-06,Break,FSHISD Annual Adopted Calendar feed,documented
+Fort Sam Houston ISD,2024-25,closed,2025-03-17,2025-03-21,Break,FSHISD Annual Adopted Calendar feed,documented
+Fort Sam Houston ISD,2025-26,first_day,2025-08-13,2025-08-13,First student day,FSHISD Annual Adopted Calendar feed,documented
+Fort Sam Houston ISD,2025-26,last_day,2026-05-22,2026-05-22,Last student day,FSHISD Annual Adopted Calendar feed,documented
+Fort Sam Houston ISD,2025-26,closed,2025-11-24,2025-11-28,Break,FSHISD Annual Adopted Calendar feed,documented
+Fort Sam Houston ISD,2025-26,closed,2025-12-22,2026-01-05,Break,FSHISD Annual Adopted Calendar feed,documented
+Fort Sam Houston ISD,2025-26,closed,2026-03-16,2026-03-20,Break,FSHISD Annual Adopted Calendar feed,documented
+DoDEA Fort Bragg,2022-23,first_day,2022-08-22,2022-08-22,First student day,DoDEA Fort Bragg calendar,documented
+DoDEA Fort Bragg,2022-23,last_day,2023-06-09,2023-06-09,Last student day,DoDEA Fort Bragg calendar,documented
+DoDEA Fort Bragg,2022-23,closed,2022-11-21,2022-11-25,Break,DoDEA Fort Bragg calendar,documented
+DoDEA Fort Bragg,2022-23,closed,2022-12-21,2023-01-03,Break,DoDEA Fort Bragg calendar,documented
+DoDEA Fort Bragg,2022-23,closed,2023-04-10,2023-04-14,Break,DoDEA Fort Bragg calendar,documented
+DoDEA Fort Bragg,2023-24,first_day,2023-08-21,2023-08-21,First student day,DoDEA Fort Bragg calendar,documented
+DoDEA Fort Bragg,2023-24,last_day,2024-06-10,2024-06-10,Last student day,DoDEA Fort Bragg calendar,documented
+DoDEA Fort Bragg,2023-24,closed,2023-11-20,2023-11-24,Break,DoDEA Fort Bragg calendar,documented
+DoDEA Fort Bragg,2023-24,closed,2023-12-18,2024-01-01,Break,DoDEA Fort Bragg calendar,documented
+DoDEA Fort Bragg,2023-24,closed,2024-04-01,2024-04-05,Break,DoDEA Fort Bragg calendar,documented
+DoDEA Fort Bragg,2024-25,first_day,2024-08-19,2024-08-19,First student day,DoDEA Fort Bragg calendar,documented
+DoDEA Fort Bragg,2024-25,last_day,2025-06-06,2025-06-06,Last student day,DoDEA Fort Bragg calendar,documented
+DoDEA Fort Bragg,2024-25,closed,2024-11-25,2024-11-29,Break,DoDEA Fort Bragg calendar,documented
+DoDEA Fort Bragg,2024-25,closed,2024-12-23,2025-01-03,Break,DoDEA Fort Bragg calendar,documented
+DoDEA Fort Bragg,2024-25,closed,2025-04-14,2025-04-18,Break,DoDEA Fort Bragg calendar,documented
+DoDEA Fort Bragg,2025-26,first_day,2025-08-18,2025-08-18,First student day,DoDEA Fort Bragg calendar,documented
+DoDEA Fort Bragg,2025-26,last_day,2026-06-05,2026-06-05,Last student day,DoDEA Fort Bragg calendar,documented
+DoDEA Fort Bragg,2025-26,closed,2025-11-24,2025-11-28,Break,DoDEA Fort Bragg calendar,documented
+DoDEA Fort Bragg,2025-26,closed,2025-12-22,2026-01-02,Break,DoDEA Fort Bragg calendar,documented
+DoDEA Fort Bragg,2025-26,closed,2026-04-06,2026-04-10,Break,DoDEA Fort Bragg calendar,documented
+Hawaii DOE,2022-23,first_day,2022-08-01,2022-08-01,First student day,Hawaii DOE official calendar 2022-23 (hawaii.armymwr.com/download_file/view/854e7e21-1ec0-4d5d-af17-5ce9e2b30ef0/6973),complete
+Hawaii DOE,2022-23,last_day,2023-05-26,2023-05-26,Last student day,Hawaii DOE official calendar 2022-23 (hawaii.armymwr.com/download_file/view/854e7e21-1ec0-4d5d-af17-5ce9e2b30ef0/6973),complete
+Hawaii DOE,2022-23,closed,2022-08-19,2022-08-19,Statehood Day,Hawaii DOE official calendar 2022-23 (hawaii.armymwr.com/download_file/view/854e7e21-1ec0-4d5d-af17-5ce9e2b30ef0/6973),complete
+Hawaii DOE,2022-23,closed,2022-09-05,2022-09-05,Labor Day,Hawaii DOE official calendar 2022-23 (hawaii.armymwr.com/download_file/view/854e7e21-1ec0-4d5d-af17-5ce9e2b30ef0/6973),complete
+Hawaii DOE,2022-23,closed,2022-10-03,2022-10-07,Fall break,Hawaii DOE official calendar 2022-23 (hawaii.armymwr.com/download_file/view/854e7e21-1ec0-4d5d-af17-5ce9e2b30ef0/6973),complete
+Hawaii DOE,2022-23,closed,2022-11-08,2022-11-08,Election Day,Hawaii DOE official calendar 2022-23 (hawaii.armymwr.com/download_file/view/854e7e21-1ec0-4d5d-af17-5ce9e2b30ef0/6973),complete
+Hawaii DOE,2022-23,closed,2022-11-11,2022-11-11,Veterans Day,Hawaii DOE official calendar 2022-23 (hawaii.armymwr.com/download_file/view/854e7e21-1ec0-4d5d-af17-5ce9e2b30ef0/6973),complete
+Hawaii DOE,2022-23,closed,2022-11-24,2022-11-25,Thanksgiving,Hawaii DOE official calendar 2022-23 (hawaii.armymwr.com/download_file/view/854e7e21-1ec0-4d5d-af17-5ce9e2b30ef0/6973),complete
+Hawaii DOE,2022-23,closed,2022-12-19,2022-12-30,Winter break,Hawaii DOE official calendar 2022-23 (hawaii.armymwr.com/download_file/view/854e7e21-1ec0-4d5d-af17-5ce9e2b30ef0/6973),complete
+Hawaii DOE,2022-23,closed,2023-01-02,2023-01-03,New Year observed; teacher workday,Hawaii DOE official calendar 2022-23 (hawaii.armymwr.com/download_file/view/854e7e21-1ec0-4d5d-af17-5ce9e2b30ef0/6973),complete
+Hawaii DOE,2022-23,closed,2023-01-16,2023-01-16,MLK Day,Hawaii DOE official calendar 2022-23 (hawaii.armymwr.com/download_file/view/854e7e21-1ec0-4d5d-af17-5ce9e2b30ef0/6973),complete
+Hawaii DOE,2022-23,closed,2023-02-20,2023-02-20,Presidents Day,Hawaii DOE official calendar 2022-23 (hawaii.armymwr.com/download_file/view/854e7e21-1ec0-4d5d-af17-5ce9e2b30ef0/6973),complete
+Hawaii DOE,2022-23,closed,2023-03-13,2023-03-17,Spring break,Hawaii DOE official calendar 2022-23 (hawaii.armymwr.com/download_file/view/854e7e21-1ec0-4d5d-af17-5ce9e2b30ef0/6973),complete
+Hawaii DOE,2022-23,closed,2023-03-27,2023-03-27,Kuhio Day observed,Hawaii DOE official calendar 2022-23 (hawaii.armymwr.com/download_file/view/854e7e21-1ec0-4d5d-af17-5ce9e2b30ef0/6973),complete
+Hawaii DOE,2022-23,closed,2023-04-07,2023-04-07,Good Friday,Hawaii DOE official calendar 2022-23 (hawaii.armymwr.com/download_file/view/854e7e21-1ec0-4d5d-af17-5ce9e2b30ef0/6973),complete
+Cumberland County Schools,2025-26,first_day,2025-08-25,2025-08-25,First student day,CCS 2025-26 Traditional Board Approved Calendar (files-backend.assets.thrillshare.com/documents/asset/uploaded_file/4929/Ccs/ec04de2a-d018-4f0e-bda9-0e5a6cd62f8d/2025-2026-Traditional-Board-Approved-Calendar.pdf),complete
+Cumberland County Schools,2025-26,last_day,2026-05-26,2026-05-26,Last student day,CCS 2025-26 Traditional Board Approved Calendar (files-backend.assets.thrillshare.com/documents/asset/uploaded_file/4929/Ccs/ec04de2a-d018-4f0e-bda9-0e5a6cd62f8d/2025-2026-Traditional-Board-Approved-Calendar.pdf),complete
+Cumberland County Schools,2025-26,closed,2025-09-01,2025-09-01,Labor Day,CCS 2025-26 Traditional Board Approved Calendar (files-backend.assets.thrillshare.com/documents/asset/uploaded_file/4929/Ccs/ec04de2a-d018-4f0e-bda9-0e5a6cd62f8d/2025-2026-Traditional-Board-Approved-Calendar.pdf),complete
+Cumberland County Schools,2025-26,closed,2025-10-13,2025-10-13,Student holiday,CCS 2025-26 Traditional Board Approved Calendar (files-backend.assets.thrillshare.com/documents/asset/uploaded_file/4929/Ccs/ec04de2a-d018-4f0e-bda9-0e5a6cd62f8d/2025-2026-Traditional-Board-Approved-Calendar.pdf),complete
+Cumberland County Schools,2025-26,closed,2025-10-20,2025-10-20,Student holiday,CCS 2025-26 Traditional Board Approved Calendar (files-backend.assets.thrillshare.com/documents/asset/uploaded_file/4929/Ccs/ec04de2a-d018-4f0e-bda9-0e5a6cd62f8d/2025-2026-Traditional-Board-Approved-Calendar.pdf),complete
+Cumberland County Schools,2025-26,closed,2025-11-04,2025-11-04,Student holiday,CCS 2025-26 Traditional Board Approved Calendar (files-backend.assets.thrillshare.com/documents/asset/uploaded_file/4929/Ccs/ec04de2a-d018-4f0e-bda9-0e5a6cd62f8d/2025-2026-Traditional-Board-Approved-Calendar.pdf),complete
+Cumberland County Schools,2025-26,closed,2025-11-11,2025-11-11,Veterans Day,CCS 2025-26 Traditional Board Approved Calendar (files-backend.assets.thrillshare.com/documents/asset/uploaded_file/4929/Ccs/ec04de2a-d018-4f0e-bda9-0e5a6cd62f8d/2025-2026-Traditional-Board-Approved-Calendar.pdf),complete
+Cumberland County Schools,2025-26,closed,2025-11-26,2025-11-28,Thanksgiving,CCS 2025-26 Traditional Board Approved Calendar (files-backend.assets.thrillshare.com/documents/asset/uploaded_file/4929/Ccs/ec04de2a-d018-4f0e-bda9-0e5a6cd62f8d/2025-2026-Traditional-Board-Approved-Calendar.pdf),complete
+Cumberland County Schools,2025-26,closed,2025-12-22,2026-01-02,Winter holidays,CCS 2025-26 Traditional Board Approved Calendar (files-backend.assets.thrillshare.com/documents/asset/uploaded_file/4929/Ccs/ec04de2a-d018-4f0e-bda9-0e5a6cd62f8d/2025-2026-Traditional-Board-Approved-Calendar.pdf),complete
+Cumberland County Schools,2025-26,closed,2026-01-05,2026-01-05,Student holiday,CCS 2025-26 Traditional Board Approved Calendar (files-backend.assets.thrillshare.com/documents/asset/uploaded_file/4929/Ccs/ec04de2a-d018-4f0e-bda9-0e5a6cd62f8d/2025-2026-Traditional-Board-Approved-Calendar.pdf),complete
+Cumberland County Schools,2025-26,closed,2026-01-19,2026-01-19,MLK Day,CCS 2025-26 Traditional Board Approved Calendar (files-backend.assets.thrillshare.com/documents/asset/uploaded_file/4929/Ccs/ec04de2a-d018-4f0e-bda9-0e5a6cd62f8d/2025-2026-Traditional-Board-Approved-Calendar.pdf),complete
+Cumberland County Schools,2025-26,closed,2026-02-13,2026-02-16,Student holidays,CCS 2025-26 Traditional Board Approved Calendar (files-backend.assets.thrillshare.com/documents/asset/uploaded_file/4929/Ccs/ec04de2a-d018-4f0e-bda9-0e5a6cd62f8d/2025-2026-Traditional-Board-Approved-Calendar.pdf),complete
+Cumberland County Schools,2025-26,closed,2026-03-13,2026-03-13,Student holiday,CCS 2025-26 Traditional Board Approved Calendar (files-backend.assets.thrillshare.com/documents/asset/uploaded_file/4929/Ccs/ec04de2a-d018-4f0e-bda9-0e5a6cd62f8d/2025-2026-Traditional-Board-Approved-Calendar.pdf),complete
+Cumberland County Schools,2025-26,closed,2026-04-03,2026-04-10,Good Friday and spring break,CCS 2025-26 Traditional Board Approved Calendar (files-backend.assets.thrillshare.com/documents/asset/uploaded_file/4929/Ccs/ec04de2a-d018-4f0e-bda9-0e5a6cd62f8d/2025-2026-Traditional-Board-Approved-Calendar.pdf),complete
+Cumberland County Schools,2025-26,closed,2026-05-25,2026-05-25,Memorial Day,CCS 2025-26 Traditional Board Approved Calendar (files-backend.assets.thrillshare.com/documents/asset/uploaded_file/4929/Ccs/ec04de2a-d018-4f0e-bda9-0e5a6cd62f8d/2025-2026-Traditional-Board-Approved-Calendar.pdf),complete

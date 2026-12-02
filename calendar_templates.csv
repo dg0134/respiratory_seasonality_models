@@ -1,0 +1,88 @@
+# 2026-27 official calendars. Every weekday without students is listed. rule says how each date is moved to earlier years.
+# week = whole-week shift closest to each year; easter/thanks = same day offset from Easter/Thanksgiving; other rules recalculate that holiday.
+district,kind,start,end,rule,label
+Hawaii DOE,first_day,2026-08-03,2026-08-03,week,First student day
+Hawaii DOE,last_day,2027-05-27,2027-05-27,week,Last student day
+Hawaii DOE,closed,2026-08-21,2026-08-21,statehood,Statehood Day
+Hawaii DOE,closed,2026-09-07,2026-09-07,labor,Labor Day
+Hawaii DOE,closed,2026-10-05,2026-10-09,week,Fall break
+Hawaii DOE,closed,2026-11-03,2026-11-03,election_even,Election Day (even years only)
+Hawaii DOE,closed,2026-11-11,2026-11-11,veterans,Veterans Day
+Hawaii DOE,closed,2026-11-26,2026-11-27,thanks,Thanksgiving and school holiday
+Hawaii DOE,closed,2026-12-21,2027-01-01,week,Winter break
+Hawaii DOE,closed,2027-01-01,2027-01-01,newyear,New Year's Day
+Hawaii DOE,closed,2027-01-04,2027-01-04,week,Teacher workday
+Hawaii DOE,closed,2027-01-18,2027-01-18,mlk,MLK Day
+Hawaii DOE,closed,2027-02-10,2027-02-10,week,Institute Day (one day Feb 8-12; Oahu date not published)
+Hawaii DOE,closed,2027-02-15,2027-02-15,presidents,Presidents Day
+Hawaii DOE,closed,2027-03-15,2027-03-19,week,Spring break
+Hawaii DOE,closed,2027-03-26,2027-03-26,goodfriday,Good Friday
+Hawaii DOE,closed,2027-03-29,2027-03-29,kuhio,Kuhio Day (school observed)
+Clover Park SD,first_day,2026-09-02,2026-09-02,week,First day grades 1-12
+Clover Park SD,last_day,2027-06-16,2027-06-16,week,Last day
+Clover Park SD,closed,2026-09-07,2026-09-07,labor,Labor Day
+Clover Park SD,closed,2026-10-12,2026-10-12,week,No school day
+Clover Park SD,closed,2026-11-11,2026-11-11,veterans,Veterans Day
+Clover Park SD,closed,2026-11-26,2026-11-27,thanks,Thanksgiving break
+Clover Park SD,closed,2026-12-21,2027-01-01,week,Winter break
+Clover Park SD,closed,2027-01-01,2027-01-01,newyear,New Year's Day
+Clover Park SD,closed,2027-01-18,2027-01-18,mlk,MLK Day
+Clover Park SD,closed,2027-01-25,2027-01-25,week,No school (snow makeup if needed)
+Clover Park SD,closed,2027-02-12,2027-02-12,week,Presidents Day weekend
+Clover Park SD,closed,2027-02-15,2027-02-15,presidents,Presidents Day
+Clover Park SD,closed,2027-04-05,2027-04-09,week,Spring break
+Clover Park SD,closed,2027-05-28,2027-05-28,week,No school (snow makeup if needed)
+Clover Park SD,closed,2027-05-31,2027-05-31,memorial,Memorial Day
+Fort Sam Houston ISD,first_day,2026-08-12,2026-08-12,week,First day of classes
+Fort Sam Houston ISD,last_day,2027-05-27,2027-05-27,week,Last day of classes
+Fort Sam Houston ISD,closed,2026-09-07,2026-09-07,labor,Labor Day
+Fort Sam Houston ISD,closed,2026-09-28,2026-09-28,week,PL day
+Fort Sam Houston ISD,closed,2026-10-12,2026-10-12,columbus,Columbus Day
+Fort Sam Houston ISD,closed,2026-10-23,2026-10-23,week,Parent conference day
+Fort Sam Houston ISD,closed,2026-11-11,2026-11-11,veterans,Veterans Day
+Fort Sam Houston ISD,closed,2026-11-23,2026-11-27,thanks,Thanksgiving break
+Fort Sam Houston ISD,closed,2026-12-07,2026-12-07,week,PL day
+Fort Sam Houston ISD,closed,2026-12-21,2026-12-31,week,Winter break
+Fort Sam Houston ISD,closed,2027-01-01,2027-01-01,newyear,New Year's Day
+Fort Sam Houston ISD,closed,2027-01-04,2027-01-04,week,Staff work day
+Fort Sam Houston ISD,closed,2027-01-18,2027-01-18,mlk,MLK Day
+Fort Sam Houston ISD,closed,2027-02-01,2027-02-01,week,PL day
+Fort Sam Houston ISD,closed,2027-02-15,2027-02-15,presidents,Presidents Day
+Fort Sam Houston ISD,closed,2027-02-26,2027-02-26,week,Parent conference day
+Fort Sam Houston ISD,closed,2027-03-08,2027-03-12,week,Spring break
+Fort Sam Houston ISD,closed,2027-03-26,2027-03-26,goodfriday,Good Friday
+Fort Sam Houston ISD,closed,2027-04-05,2027-04-05,week,PL day
+Fort Sam Houston ISD,closed,2027-04-23,2027-04-23,week,Battle of Flowers
+Cumberland County Schools,first_day,2026-08-24,2026-08-24,week,First day for students
+Cumberland County Schools,last_day,2027-05-28,2027-05-28,week,Last day for students
+Cumberland County Schools,closed,2026-09-07,2026-09-07,labor,Labor Day
+Cumberland County Schools,closed,2026-10-26,2026-10-26,week,Student holiday
+Cumberland County Schools,closed,2026-11-03,2026-11-03,election,Student holiday (Election Day)
+Cumberland County Schools,closed,2026-11-11,2026-11-11,veterans,Veterans Day
+Cumberland County Schools,closed,2026-11-23,2026-11-27,thanks,Thanksgiving
+Cumberland County Schools,closed,2026-12-21,2027-01-01,week,Winter holidays
+Cumberland County Schools,closed,2027-01-01,2027-01-01,newyear,New Year's Day
+Cumberland County Schools,closed,2027-01-18,2027-01-19,mlk2,MLK Day and student holiday
+Cumberland County Schools,closed,2027-02-15,2027-02-15,presidents,Student holiday
+Cumberland County Schools,closed,2027-03-25,2027-04-02,easter,Good Friday week and spring break
+DoDEA Fort Bragg,first_day,2026-08-17,2026-08-17,week,First day K-8
+DoDEA Fort Bragg,last_day,2027-06-04,2027-06-04,week,Last day
+DoDEA Fort Bragg,closed,2026-09-07,2026-09-07,labor,Labor Day
+DoDEA Fort Bragg,closed,2026-09-23,2026-09-23,week,CSI day
+DoDEA Fort Bragg,closed,2026-10-05,2026-10-05,week,CCR day
+DoDEA Fort Bragg,closed,2026-10-12,2026-10-12,columbus,Columbus Day
+DoDEA Fort Bragg,closed,2026-10-23,2026-10-23,week,Teacher workday
+DoDEA Fort Bragg,closed,2026-11-05,2026-11-06,week,Parent/teacher conferences
+DoDEA Fort Bragg,closed,2026-11-11,2026-11-11,veterans,Veterans Day
+DoDEA Fort Bragg,closed,2026-11-23,2026-11-27,thanks,Thanksgiving break
+DoDEA Fort Bragg,closed,2026-12-11,2026-12-11,week,CCR day
+DoDEA Fort Bragg,closed,2026-12-21,2027-01-01,week,Winter break
+DoDEA Fort Bragg,closed,2027-01-01,2027-01-01,newyear,New Year's Day
+DoDEA Fort Bragg,closed,2027-01-18,2027-01-18,mlk,MLK Day
+DoDEA Fort Bragg,closed,2027-01-22,2027-01-22,week,Teacher workday
+DoDEA Fort Bragg,closed,2027-02-15,2027-02-15,presidents,Presidents Day
+DoDEA Fort Bragg,closed,2027-02-26,2027-02-26,week,CCR day
+DoDEA Fort Bragg,closed,2027-03-10,2027-03-10,week,CSI day
+DoDEA Fort Bragg,closed,2027-03-26,2027-04-02,easter,Teacher workday and spring break
+DoDEA Fort Bragg,closed,2027-04-19,2027-04-19,week,CCR day
+DoDEA Fort Bragg,closed,2027-05-31,2027-05-31,memorial,Memorial Day
